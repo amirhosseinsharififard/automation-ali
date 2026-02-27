@@ -1,0 +1,11 @@
+@import "tailwindcss/preflight";
+/* stylelint-disable-next-line at-rule-no-unknown */
+@tailwind utilities;
+
+/* You might need to add custom components here if you had them in @tailwind components */
+/* For example: */
+/* @layer components { */
+/*   .btn { */
+/*     @apply px-4 py-2 rounded; */
+/*   } */
+/* } */
